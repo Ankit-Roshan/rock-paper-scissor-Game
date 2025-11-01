@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>RPS Game</title>
+</head>
+
+<body>
+    <h1>Rock Paper Scissor</h1>
+    <div class="container">
+        <div class="scoreBoard">
+            <h3>SCORE</h3>
+            <div class="numbers">
+                <p>You : <span id="you"></span></p>
+                <p>Computer : <span id="comp"></span></p>
+            </div>
+        </div>
+        <div class="draw"></div>
+        <div class="symbols">
+            <div class="choice">
+                <img src="./images/rock.png" alt="" id="rock">
+            </div>
+            <div class="choice">
+                <img src="./images/paper.png" alt="" id="paper">
+            </div>
+            <div class="choice">
+                <img src="./images/scissors.png" alt="" id="scissor">
+            </div>
+        </div>
+        <div class="message">
+            <p class="info"></p>
+        </div>
+        <div class="play">
+            <!-- <button class="play">PLAY</button> -->
+            <button class="reset">Reset</button>
+            <button class="kala">Dark</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
